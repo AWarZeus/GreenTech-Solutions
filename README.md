@@ -26,7 +26,7 @@ The primary target audience is small and medium-sized businesses that want to ad
 
 Replace this with your GitHub Pages link after publishing:
 
-https://yourusername.github.io/repository-name/
+https://awarzeus.github.io/GreenTech-Solutions/index.html
 
 ## Features
 
@@ -83,12 +83,6 @@ JavaScript features include:
 
 The site uses media queries to adjust the layout for tablets and phones. The cards, hero section, product filter, and contact layout stack on smaller screens.
 
-For the final submission, include 2-3 screenshots from browser device emulation:
-
-1. Desktop view
-2. Tablet view
-3. Mobile view
-
 ### Accessibility
 
 Accessibility features include:
@@ -121,16 +115,3 @@ Accessibility features include:
 Open `index.html` in a web browser.
 
 To publish online, upload the files to GitHub and enable GitHub Pages.
-
-## Video Tour Checklist
-
-For the short video tour, show:
-
-1. The live GitHub Pages site
-2. The navigation bar working
-3. The homepage and theme
-4. The product search and filter
-5. The show/hide product details buttons
-6. The contact form validation
-7. The mobile responsive view
-8. The GitHub repository files
