@@ -24,8 +24,6 @@ The primary target audience is small and medium-sized businesses that want to ad
 
 ## Live Site Link
 
-Replace this with your GitHub Pages link after publishing:
-
 https://awarzeus.github.io/GreenTech-Solutions/index.html
 
 ## Features
@@ -60,7 +58,7 @@ CSS features include:
 - rounded borders
 - table styling
 - mobile media queries
-- high-contrast mode styling
+- high-contrast styling
 
 ### JavaScript
 
@@ -74,7 +72,6 @@ JavaScript features include:
 - product search
 - category filter
 - show/hide product details
-- contact form validation
 - newsletter message
 - save resource button
 - high contrast button
@@ -90,10 +87,7 @@ Accessibility features include:
 - alt text for images
 - form labels
 - sufficient color contrast
-- keyboard focus styling
-- skip link
 - high contrast button
-- semantic HTML structure
 
 ## Pages Included
 
@@ -113,5 +107,3 @@ Accessibility features include:
 ## How to Run
 
 Open `index.html` in a web browser.
-
-To publish online, upload the files to GitHub and enable GitHub Pages.
