@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products | GreenTech Solutions</title>
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+
+<a class="skip-link" href="#mainContent">Skip to main content</a>
+
+
+<header class="site-header">
+  <div class="header-content">
+    <h1>GreenTech Solutions</h1>
+    <p>Eco-friendly technology for smarter, cleaner businesses</p>
+  </div>
+</header>
+
+<nav class="navbar">
+  <button id="menuButton" class="menu-button" type="button">Menu</button>
+
+  <div id="navLinks" class="nav-links">
+    <a href="../index.html">Home</a>
+    <a href="about.html">About Us</a>
+    <a href="products.html">Products</a>
+    <a href="blog.html">Blog</a>
+    <a href="contact.html">Contact</a>
+
+    <button id="contrastButton" class="contrast-button" type="button">High Contrast</button>
+  </div>
+
+</nav>
+
+
+<main id="mainContent">
+
+  <section class="page-title">
+    <h2>Products and Services</h2>
+    <p>Use the search box or category filter to explore GreenTech's sustainability solutions.</p>
+  </section>
+
+  <section class="filter-box">
+    <div>
+      <label for="productSearch">Search Products:</label>
+      <input type="text" id="productSearch" placeholder="Search energy, recycling, software...">
+    </div>
+
+    <div>
+      <label for="categoryFilter">Filter by Category:</label>
+      <select id="categoryFilter">
+        <option value="all">All</option>
+        <option value="energy">Energy</option>
+        <option value="recycling">Recycling</option>
+        <option value="software">Software</option>
+      </select>
+    </div>
+  </section>
+
+  <p id="searchMessage" class="message"></p>
+
+  <section class="cards" id="productList">
+    <article class="card product" data-category="energy">
+      <img src="../images/battery.jpg" alt="Energy monitoring product">
+      <h3>Greener Energy</h3>
+      <p>Description of energy saving solution.</p>
+      <button class="details-button" type="button">Show Details</button>
+      <p class="details">This is the reason you should choose to partner with us and gain access to this product.</p>
+    </article>
+
+    <article class="card product" data-category="recycling">
+      <img src="../images/Arrows.jpg" alt="Smart recycling product">
+      <h3>Greener Recycling</h3>
+      <p>Description of energy saving solution.</p>
+      <button class="details-button" type="button">Show Details</button>
+      <p class="details">This is the reason you should choose to partner with us and gain access to this product.</p>
+    </article>
+
+    <article class="card product" data-category="software">
+      <img src="../images/chart.jpg" alt="Carbon tracking software">
+      <h3>Greener Software</h3>
+      <p>Description of energy saving solution.</p>
+      <button class="details-button" type="button">Show Details</button>
+      <p class="details">This is the reason you should choose to partner with us and gain access to this product.</p>
+    </article>
+  </section>
+
+</main>
+
+
+<footer>
+  <p>&copy; 2026 GreenTech Solutions</p>
+  <p>Email: <i>email address</i> | Phone: <i>phone number</i></p>
+</footer>
+
+
+<script src="../js/script.js"></script>
+</body>
+</html>

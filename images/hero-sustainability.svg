@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="450" viewBox="0 0 700 450">
+  <rect width="700" height="450" fill="#f7f3ea"/>
+  <rect y="240" width="700" height="120" fill="#f2d77b"/>
+  <circle cx="350" cy="230" r="85" fill="#b7d85c"/>
+  <path d="M0 330 C130 260, 250 350, 370 300 C500 250, 580 310, 700 270 L700 450 L0 450 Z" fill="#2f7d4c"/>
+  <path d="M0 370 C160 300, 290 400, 430 340 C540 300, 620 360, 700 330 L700 450 L0 450 Z" fill="#123524" opacity="0.85"/>
+  <rect x="100" y="165" width="250" height="140" rx="16" fill="#ffffff" stroke="#123524" stroke-width="6"/>
+  <polyline points="130,260 165,235 200,250 235,210 310,230" fill="none" stroke="#2f7d4c" stroke-width="8"/>
+  <rect x="430" y="250" width="145" height="80" fill="#1d3d4f"/>
+  <line x1="465" y1="250" x2="465" y2="330" stroke="#ffffff" stroke-width="3"/>
+  <line x1="510" y1="250" x2="510" y2="330" stroke="#ffffff" stroke-width="3"/>
+  <line x1="430" y1="275" x2="575" y2="275" stroke="#ffffff" stroke-width="3"/>
+  <line x1="430" y1="305" x2="575" y2="305" stroke="#ffffff" stroke-width="3"/>
+  <line x1="600" y1="130" x2="600" y2="260" stroke="#ffffff" stroke-width="9"/>
+  <line x1="600" y1="145" x2="545" y2="110" stroke="#ffffff" stroke-width="8"/>
+  <line x1="600" y1="145" x2="655" y2="110" stroke="#ffffff" stroke-width="8"/>
+  <line x1="600" y1="145" x2="610" y2="80" stroke="#ffffff" stroke-width="8"/>
+  <text x="560" y="205" font-size="64" fill="#2f7d4c" font-family="Arial">♻</text>
+</svg>

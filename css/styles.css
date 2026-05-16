@@ -1,0 +1,415 @@
+/* General page styles */
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f7f3ea;
+  color: #1c1c1c;
+  line-height: 1.6;
+}
+
+img {
+  max-width: 100%;
+}
+
+.skip-link {
+  position: absolute;
+  left: -999px;
+  background-color: #123524;
+  color: white;
+  padding: 10px;
+}
+
+.skip-link:focus {
+  left: 10px;
+  top: 10px;
+}
+
+/* Header */
+.site-header {
+  background-color: rgb(0, 63, 0);
+  color: white;
+  padding: 25px;
+  text-align: center;
+}
+
+.site-header h1 {
+  margin: 0;
+  font-size: 2.3rem;
+}
+
+.site-header p {
+  margin-bottom: 0;
+}
+
+/* Navigation */
+.navbar {
+  background-color: #2d7848;
+  padding: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  margin: 0 10px;
+  font-weight: bold;
+}
+
+.nav-links a:hover {
+  text-decoration: underline;
+}
+
+.menu-button {
+  display: none;
+}
+
+.contrast-button,
+.menu-button {
+  background-color: white;
+  color: #123524;
+  border: 2px solid #123524;
+  border-radius: 8px;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+/* Main layout */
+main {
+  max-width: 1100px;
+  margin: auto;
+  padding: 25px;
+}
+
+section {
+  margin-bottom: 35px;
+}
+
+h2 {
+  color: #123524;
+}
+
+/* Hero */
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 30px;
+}
+
+.hero h2 {
+  font-size: 2.2rem;
+  margin-top: 0;
+}
+
+.hero img {
+  border-radius: 18px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+/* Buttons */
+.button,
+button {
+  background-color: #2f7d4c;
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 8px;
+  text-decoration: none;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.button.secondary {
+  background-color: #8a6a43;
+}
+
+.button:hover,
+button:hover {
+  background-color: #123524;
+}
+
+.button-row {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+/* Cards */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  text-align: center;
+  border-radius: 14px;
+}
+
+.card {
+  background-color: white;
+  border: 1px solid #cccccc;
+  border-radius: 14px;
+  padding: 20px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+}
+
+.card img {
+  display: block;
+  margin: 0 auto 15px auto;
+  width: 160px;
+  height: 130px;
+  object-fit: contain;
+  border-radius: 10px;
+}
+
+/* Other sections */
+.callout,
+.info-box,
+.newsletter,
+.contact-info {
+  background-color: #dff3e5;
+  border-radius: 14px;
+  padding: 20px;
+}
+
+.page-title {
+  background-color: white;
+  border-left: 8px solid #2f7d4c;
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.two-column,
+.contact-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+}
+
+.timeline {
+  background-color: white;
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.timeline p {
+  border-left: 4px solid #2f7d4c;
+  padding-left: 12px;
+}
+
+/* Forms */
+form {
+  background-color: white;
+  border: 1px solid #cccccc;
+  border-radius: 14px;
+  padding: 20px;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  margin-top: 12px;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid #777777;
+  border-radius: 6px;
+  box-sizing: border-box;
+  font-size: 1rem;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 3px solid #2f7d4c;
+}
+
+.message {
+  font-weight: bold;
+  color: #123524;
+}
+
+/* Products */
+.filter-box {
+  background-color: white;
+  border-radius: 14px;
+  padding: 20px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  border: 1px solid #cccccc;
+}
+
+.details {
+  display: none;
+  background-color: #f7f3ea;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+/* Table */
+.table-container {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: white;
+}
+
+caption {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+th {
+  background-color: #123524;
+  color: white;
+}
+
+th,
+td {
+  border: 1px solid #777777;
+  padding: 10px;
+  text-align: left;
+}
+
+/* Footer */
+footer {
+  background-color: rgba(109, 83, 23, 0.948);
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+/* High contrast mode */
+.high-contrast {
+  background-color: white;
+  color: black;
+}
+
+.high-contrast .site-header,
+.high-contrast footer {
+  background-color: black;
+  color: white;
+}
+
+.high-contrast .navbar {
+  background-color: black;
+}
+
+.high-contrast .nav-links a {
+  color: white;
+}
+
+.high-contrast h2 {
+  color: black;
+}
+
+.high-contrast .card,
+.high-contrast form,
+.high-contrast .page-title,
+.high-contrast .filter-box,
+.high-contrast .callout,
+.high-contrast .info-box,
+.high-contrast .newsletter,
+.high-contrast .contact-info,
+.high-contrast .timeline {
+  background-color: white;
+  color: black;
+  border: 3px solid black;
+}
+
+.high-contrast button,
+.high-contrast .button {
+  background-color: black;
+  color: white;
+  border: 2px solid black;
+}
+
+.high-contrast input,
+.high-contrast select,
+.high-contrast textarea {
+  background-color: white;
+  color: black;
+  border: 2px solid black;
+}
+
+.high-contrast th {
+  background-color: black;
+  color: white;
+}
+
+.high-contrast td {
+  background-color: white;
+  color: black;
+  border: 2px solid black;
+}
+
+/* Mobile styles */
+@media screen and (max-width: 800px) {
+  .navbar {
+    flex-wrap: wrap;
+  }
+
+  .menu-button {
+    display: inline-block;
+  }
+
+  .nav-links {
+    display: none;
+    width: 100%;
+    text-align: center;
+  }
+
+  .nav-links.show {
+    display: block;
+  }
+
+  .nav-links a {
+    display: block;
+    margin: 10px;
+  }
+
+  .hero,
+  .two-column,
+  .contact-layout,
+  .filter-box {
+    grid-template-columns: 1fr;
+  }
+
+  .cards {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media screen and (max-width: 550px) {
+  main {
+    padding: 15px;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .hero h2 {
+    font-size: 1.8rem;
+  }
+
+  .button-row {
+    display: block;
+  }
+
+  .button {
+    display: block;
+    margin-bottom: 10px;
+    text-align: center;
+  }
+}
